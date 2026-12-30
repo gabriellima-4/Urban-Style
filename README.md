@@ -48,6 +48,7 @@ Toda a identificação visual da empresa foi feita por mim utilizando Figma e Po
 <img align="center" src="https://img.icons8.com/?size=100&id=JChkA69vF7Lo&format=png&color=000000" width=64 />
 <img align="center" src="https://img.icons8.com/?size=100&id=h5aGExIW8Uft&format=png&color=000000" width=64 />
 <img align="center" width=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />
+<img align="center" width=64 src="https://img.icons8.com/?size=100&id=118523&format=png&color=000000">
 </p>
 
 <br/>
